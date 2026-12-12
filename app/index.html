@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>نظام إدارة الفندق</title>
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <span class="logo">M</span>
+    <div>
+      <h1>نظام إدارة الفندق</h1>
+      <p class="muted">مكتب الاستقبال: الغرف والنزلاء والحجوزات</p>
+    </div>
+  </div>
+  <div class="today" id="today-label"></div>
+</header>
+
+<main>
+  <section id="app" class="dash" aria-label="لوحة المتابعة"></section>
+
+  <nav class="tabs" role="tablist">
+    <button class="tab active" data-tab="rooms" role="tab">الغرف</button>
+    <button class="tab" data-tab="guests" role="tab">النزلاء</button>
+    <button class="tab" data-tab="bookings" role="tab">الحجوزات</button>
+  </nav>
+
+  <section id="panel-rooms" class="panel"></section>
+  <section id="panel-guests" class="panel hidden"></section>
+  <section id="panel-bookings" class="panel hidden"></section>
+</main>
+
+<div id="toast" class="toast hidden" role="status"></div>
+</body>
+</html>
