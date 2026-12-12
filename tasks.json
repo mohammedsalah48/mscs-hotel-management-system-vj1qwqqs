@@ -1,0 +1,50 @@
+[
+  {
+    "id": "TSK-Z6SNZ422B06GZX8A",
+    "title": "هيكل الصفحة والتنسيق",
+    "owner": "Rami",
+    "manager": "Omar",
+    "department": "Software",
+    "status": "COMPLETED",
+    "deadline": null,
+    "acceptance_criteria": "الصفحة تفتح وفيها #app وثلاث تابات وتنسيق واضح على الموبايل",
+    "deliverable": null,
+    "result": "ملفات: index.html · style.css (4405 بايت) — عدّت الفحص"
+  },
+  {
+    "id": "TSK-351C3BSP128R65XS",
+    "title": "وحدة الغرف والنزلاء",
+    "owner": "Ziad",
+    "manager": "Omar",
+    "department": "Software",
+    "status": "COMPLETED",
+    "deadline": null,
+    "acceptance_criteria": "إضافة غرفة ونزيل تظهر في الجدول فوراً وبتتحفظ",
+    "deliverable": null,
+    "result": "ملفات: rooms.js · guests.js (7862 بايت) — عدّت الفحص"
+  },
+  {
+    "id": "TSK-2C231WNHSV40DQ7H",
+    "title": "لوحة المتابعة والحفظ",
+    "owner": "Rami",
+    "manager": "Omar",
+    "department": "Software",
+    "status": "COMPLETED",
+    "deadline": null,
+    "acceptance_criteria": "المؤشرات بتتغير بعد أي عملية والبيانات بتفضل بعد إعادة التحميل",
+    "deliverable": null,
+    "result": "ملفات: dashboard.js (2002 بايت) — عدّت الفحص"
+  },
+  {
+    "id": "TSK-SQRBWYNBAGF0AWCN",
+    "title": "محرك الحجوزات والتسعير",
+    "owner": "Layla",
+    "manager": "Omar",
+    "department": "Software",
+    "status": "COMPLETED",
+    "deadline": null,
+    "acceptance_criteria": "الحجز المتعارض بيترفض برسالة عربية والإجمالي بيتحسب صح",
+    "deliverable": null,
+    "result": "ملفات: bookings.js (7018 بايت) — عدّت الفحص"
+  }
+]
